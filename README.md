@@ -4,26 +4,26 @@ A compact German-language fan companion for WoW Forever with builds and talent p
 
 **Live site:** https://derb3rt.github.io/azeroth-atlas/
 
-## Features · Companion 2.0 (2026-11-14)
+## Features · Companion 2.2 (2026-11-28)
 
-- **Build library + talents:** 9 classes, level slider, offline Forever talent snapshots and optional updated community talent data.
-- **Character manager:** multiple profiles, separate levels, factions, builds, professions, personal notes, manual talents, equipment text fields and loot wishlists.
+- **Build library + talents:** 9 classes, personal healer-first Balance/Restoration druid 15/0/36 as well as original Cat/Feral build, level slider, offline Forever talent snapshots and optional updated community talent data.
+- **Character manager:** multiple profiles, separate levels, factions, builds, personal notes, manual talents, equipment text fields and loot wishlists.
 - **Smart Loot Advisor:** curated dungeon drops with per-role and level heuristics, wishlist, obtained progress, source labels and manual equipment tracking.
 - **Dungeon Companion:** dungeon selection with level and faction filtering, entrance and quest hints where documented, boss-level loot grouping and wishlist interaction.
 - **Interactive farming map:** clickable schematic zone markers on Eastern Kingdoms / Kalimdor, level/material filters and a link to schedule a farm into the session planner.
 - **Build comparison:** compare two builds of the same class, their level-scaled talent distribution and editorial solo/dungeon rotations, stat priority and professions.
-- **Session planner:** 15–120 minute flexible plans for XP, loot, dungeons, professions or gold with checkable steps and per-character progress.
+- **Session planner:** 15–120 minute flexible plans for XP, loot, dungeons or gold with checkable steps and per-character progress.
 - **Local backup:** the original JSON backup now includes new profiles and is compatible with previous backups (schema 1).
 
 ## How it works
 
-Static site: `index.html` + `assets/features.js` + `assets/features.css`. No framework, installation, account, API key, analytics or backend.
+Static site: `index.html`, `assets/features.js`, `assets/features.css`, `assets/layout.js` and `assets/layout.css`. No framework, installation, account, API key, analytics or backend.
 
 Azeroth Atlas stores user data only in browser `localStorage` with two separate keys:
 - `azeroth-atlas-v1` for the original app state and historical build presets
 - `azeroth-atlas-companion-v2` for profiles and new functions
 
-**Privacy:** There is no cross-device synchronization. To move between devices, use the JSON backup under **Meine Notizen**. Browser storage can be cleared by browser maintenance.
+**Privacy:** There is no cross-device synchronization. To move between devices, use the JSON backup under **Mein Charakter → Notizen & Backup**. Browser storage can be cleared by browser maintenance.
 
 ## Source quality and boundaries
 
@@ -62,11 +62,20 @@ Validated in headless Chromium on 2026-11-14 with offline resources and an isola
 
 These are browser smoke tests, not a full in-game verification of WoW Forever drops, skills, or hotfixes.
 
-## Neues Modul · Berufe-Levelguide (2.1)
+## Neues Layout (2.2) · Hochkant-Optimierung
 
-Der Tab **Berufe** enthält kuratierte Forever-Levelrouten für **Schneiderei, Verzauberkunst, Alchemie, Schmiedekunst, Ingenieurskunst, Lederverarbeitung, Erste Hilfe und Kochkunst** (Skill 1–300) mit geschätzten Herstellungszahlen, Materialbedarf pro Rezept, Freischalt-Hinweisen und den Originalquellen. Zusätzliche Einstiegshinweise: Bergbau, Kräuterkunde, Kürschnerei und Angeln.
+Fünf Hauptbereiche ersetzen die frühere Tab-Leiste mit 13 Menüpunkten:
 
-- Skill, Zielskill, pro Rezept bereits hergestellte Stückzahl und vorhandene Materialien werden **pro Charakter und Beruf** in `azeroth-atlas-companion-v2` lokal gesichert. Das bestehende JSON-Backup nimmt sie mit.
-- Die Einkaufsliste verrechnet automatisch bekannte selbstgefertigte Vorprodukte wie Stoffballen. Bei anderen Vorprodukten (Runenstäbe, Copper Bolts, Schleifsteine) ist die Eigenherstellung **nicht vollständig aufgelöst**; beachte die Rezept-Hinweise und prüfe den Bestand.
-- **Craft-Zahlen sind Planwerte, keine Garantien.** Gelbe und grüne Skill-Ups haben eine Chance; der Skill muss manuell nachgeführt werden. Goldpreise sind nicht berücksichtigt. Wenn du mitten in der Route beginnst, solltest du bereits vorhandene Stoffballen und Komponenten im Inventar eintragen.
-- Primärquelle für sechs Herstellungsberufe: [Classic WoW Forever Profession Leveling](https://classicwowforever.com/professions/) aus Forever-Client **1.60.1.70634 (27.10.2026)**. Erste Hilfe: [Warcraft Forever Wiki](https://www.warcraftforever.wiki/wiki/First_Aid) (älterer Beta-Client). Kochkunst: [AllThingsHow](https://allthings.how/wow-forever-cooking-leveling/) (08.11.2026). Für aktuelle Client-Routen sind in der App zusätzliche Links zu [METAMMO](https://metammo.com/wow-forever/professions) (Live-Client **1.60.1.70938**, 13.11.2026) hinterlegt. Die Snapshot-Pläne werden **nicht** automatisch aus der externen Website synchronisiert; Hotfixes können Angaben ändern.
+1. **Start** – persönlicher Überblick und Druiden-Heiler-Empfehlung
+2. **Builds & Talente** – Builds, Talentplan und Vergleich
+3. **Dungeons & Loot** – Loot Advisor, Bossguides und Dungeonliste
+4. **Farmen & Planen** – Farmkarte, Spots und Sessionplaner
+5. **Mein Charakter** – Profile sowie Notizen und Backup
+
+Der große Hero-Bereich wurde kompakter; Unterbereiche erscheinen erst nach Auswahl des Hauptbereichs. Auf schmalen/hochkant orientierten Bildschirmen bricht die Hauptnavigation automatisch in zwei oder drei Spalten um. Die persönliche Empfehlung für den Druiden ist ein **heilerorientierter Balance/Restoration-Vorschlag 15/0/36**, mit Swiftmend, Nature’s Swiftness und Wild Growth. Der bisherige **Feral / Heal Hybrid 9/32/10** bleibt verfügbar.
+
+**Entfernt:** Der Berufe-Levelguide (1–300) und die entsprechenden sichtbaren Bedienelemente. Bestehende gespeicherte Berufe-Planstände in `azeroth-atlas-companion-v2` werden **bewusst nicht gelöscht**; ein früheres Backup oder Git-Revisionsstand kann sie wieder nutzbar machen. Das JSON-Backup exportiert weiterhin den gespeicherten Datenbestand.
+
+**Talentquelle und Einschränkung:** Die 15/0/36-Verteilung wurde anhand der [Forever-Talentdaten von forever-xp](https://github.com/Jweyant/forever-xp) auf Voraussetzungen und 51 Punkte geprüft. Die Verteilung ist ein persönlicher Level-/Dungeon-Kompromiss, kein als optimal belegtes Raid- oder DPS-Benchmark-Ergebnis. Grundlage für Heiler-Builds: [Wowhead Restoration Healer Leveling](https://www.wowhead.com/forever/guide/classes/druid/restoration/healer-leveling-tips) und [Method Restoration Druid](https://www.method.gg/wow-forever/class-guides/restoration-druid/talents).
+
+**Technische Prüfungen, 28.11.2026:** JavaScript-Syntax der drei Skripte, Navigation und deren Asset-Reihenfolge, Erhalt beider Druiden-Builds, Entfernung der Berufs-Navigation, Erhalt der lokalen Speicher-Schlüssel sowie Talentbaum-Validierung. Ein vollständiger erneuter Browser-/Gerätetest der Version 2.2 wurde nicht durchgeführt.
