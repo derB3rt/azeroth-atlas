@@ -1,0 +1,101 @@
+/* Azeroth Atlas 2.2 — streamlined responsive layout, compact hero, grouped navigation. */
+/* One navigation surface for all screen sizes, instead of duplicated scrolling menus. */
+.desktop-nav,.mobile-nav,.hamburger{display:none!important}
+.header .head-row{height:60px;gap:15px}
+.header .brand-mark{width:35px;height:35px;border-radius:10px}
+.header .brand-mark svg{width:22px;height:22px}
+.header .brand-name{font-size:15px}
+.header .head-right{margin-left:auto}
+.header .save-indicator{font-size:10px;padding:6px 9px}
+.main{padding-top:20px;padding-bottom:60px}
+.hero{min-height:0;padding:20px 24px;border-radius:17px;box-shadow:0 8px 22px #0207132e}
+.hero::before,.hero::after{display:none}
+.hero-layout{grid-template-columns:minmax(0,1fr) minmax(170px,220px);gap:20px;align-items:center}
+.hero .eyebrow,.hero p{display:none}
+.hero h1{font-size:clamp(20px,2.5vw,28px);margin:0;line-height:1.35;letter-spacing:-.025em}
+.hero h1 br{display:none}
+.hero-stats{margin-top:12px;gap:7px}
+.hero .chip{padding:4px 9px;font-size:11px}
+.hero-card{padding:12px 16px;border-radius:12px}
+.hero-card h3{font-size:10px;margin-bottom:1px}
+.hero-card .hero-big{font-size:32px}
+.hero-card .hero-big small{font-size:12px}
+.hero-card .progress-track{margin:6px 0 6px}
+.controlbar{margin-top:16px;gap:12px}
+.controlbar .field-label{font-size:11px}
+.controlbar .select{min-height:38px}
+#tabs.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;overflow:visible;white-space:normal;margin:17px 0 0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;scroll-snap-type:none}
+#tabs .atlas-main-tab{display:flex;align-items:center;justify-content:center;min-width:0;gap:9px;padding:12px 9px;border:1px solid #354458;border-radius:12px;background:#141f30;color:#b5c8dc;line-height:1.25;font-size:13px;font-weight:750;text-align:center;min-height:49px;white-space:normal;cursor:pointer;transition:background .16s,color .16s,border-color .16s}
+#tabs .atlas-main-tab:hover{background:#223248;color:#f0f5fd;border-color:#70839c}
+#tabs .atlas-main-tab.active{color:#f2d495;border-color:#d4aa6a;background:linear-gradient(125deg,#302f2a,#222c38);box-shadow:inset 0 0 0 1px #dfc18618}
+#tabs .atlas-tab-icon{font-size:19px;font-weight:600;line-height:1;color:#d3ac72}
+#tabs .atlas-main-tab:focus-visible,#subtabs .atlas-subnav-tab:focus-visible{outline:2px solid #e7c785;outline-offset:2px}
+#subtabs{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:11px 0 21px;padding:0 2px}
+#subtabs[hidden]{display:none}
+#subtabs .atlas-subnav-label{color:#7f93ad;font-size:11px;text-transform:uppercase;letter-spacing:.1em;font-weight:800;margin-right:5px}
+#subtabs .atlas-subnav-tab{border-radius:8px;border:1px solid transparent;background:#1a2839;color:#a9bed6;padding:8px 14px;min-height:35px;font-size:12px;font-weight:700;cursor:pointer}
+#subtabs .atlas-subnav-tab:hover{border-color:#6e849c;color:#f4f8fe}
+#subtabs .atlas-subnav-tab.active{background:#314054;color:#f8d69b;border-color:#b38b50}
+#section-overview .atlas-character-strip{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 18px;margin-bottom:14px!important}
+#section-overview .atlas-character-strip strong{display:block;font-size:16px}
+#section-overview .atlas-character-strip .atlas-muted{display:block}
+#section-overview .info-grid{gap:11px}
+#section-overview .glass{box-shadow:none}
+.atlas-recommendation{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:linear-gradient(108deg,#172c29,#161f2d);border:1px solid #426b5a;border-radius:16px;padding:18px 21px;margin:0 0 17px}
+.atlas-rec-copy{min-width:0;flex:1 1 340px}
+.atlas-rec-label{color:#7bdcc4;font-size:10px;font-weight:850;letter-spacing:.12em}
+.atlas-recommendation h3{font-size:19px;margin:5px 0 7px;line-height:1.2}
+.atlas-recommendation h3 span{color:#dfbd77;font-size:14px;font-weight:600}
+.atlas-recommendation p{margin:0;color:#b4c7d5;line-height:1.5;font-size:12px;max-width:700px}
+.atlas-rec-actions{display:flex;flex:0 0 auto;gap:8px;flex-wrap:wrap}
+.atlas-rec-actions button{padding:9px 12px;border-radius:9px;cursor:pointer;font-size:12px;font-weight:800}
+.atlas-rec-primary{background:#d5b374;color:#1e211b;border:1px solid #edd195}
+.atlas-rec-secondary{background:#23354a;color:#d1e2f2;border:1px solid #4b6680}
+@media(max-width:1100px){
+  .shell{padding-left:21px;padding-right:21px}
+  .controlbar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .controlbar>div:first-child{grid-column:1;grid-row:1}
+  .controlbar>.extra{grid-column:2;grid-row:1}
+  .controlbar>div:nth-child(2){grid-column:1;grid-row:2}
+  .controlbar>div:nth-child(3){grid-column:2;grid-row:2}
+  #section-overview .layout-two{grid-template-columns:1fr}
+  #section-overview .info-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:940px){
+  #tabs.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+  #tabs .atlas-main-tab{min-height:44px;padding:10px;font-size:12px}
+  .hero-layout{grid-template-columns:minmax(0,1fr) 170px}
+  .hero{padding:16px 19px}
+  .hero-card{padding:9px 12px}
+  .hero-card .hero-big{font-size:28px}
+  .atlas-rec-actions{flex:1 1 100%;justify-content:flex-start}
+}
+@media(max-width:700px){
+  .header .head-row{height:56px}
+  .header .brand-name{font-size:13px}
+  .header .save-indicator{display:none}
+  .main{padding-top:12px}
+  .shell{padding-left:13px;padding-right:13px}
+  .hero{padding:15px 17px;border-radius:13px}
+  .hero-layout{grid-template-columns:1fr;gap:11px}
+  .hero h1{font-size:21px}
+  .hero-card{display:flex;gap:14px;align-items:center;padding:10px 13px}
+  .hero-card .hero-big{font-size:27px}
+  .hero-card .tiny{font-size:10px}
+  .controlbar{grid-template-columns:1fr 1fr;gap:10px;padding:12px}
+  .controlbar>div:first-child{grid-column:1;grid-row:1}
+  .controlbar>.extra{grid-column:2;grid-row:1}
+  .controlbar>div:nth-child(2){grid-column:1 / -1;grid-row:2}
+  .controlbar>div:nth-child(3){grid-column:1 / -1;grid-row:3}
+  #tabs.tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:12px}
+  #tabs .atlas-main-tab{justify-content:flex-start;font-size:12px;min-height:42px;padding:9px 12px;text-align:left}
+  #tabs .atlas-tab-icon{font-size:18px}
+  #tabs .atlas-main-tab:last-child:nth-child(odd){grid-column:1 / -1}
+  #subtabs{margin:9px 0 15px;gap:6px}
+  #subtabs .atlas-subnav-label{display:none}
+  #subtabs .atlas-subnav-tab{padding:8px 11px}
+  #section-overview .info-grid{grid-template-columns:1fr}
+  .atlas-recommendation{padding:15px;gap:12px}
+  .atlas-recommendation h3{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){#tabs .atlas-main-tab{transition:none}}
