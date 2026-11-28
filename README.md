@@ -88,3 +88,12 @@ Der große Hero-Bereich wurde kompakter; Unterbereiche erscheinen erst nach Ausw
 - Der automatische Levelplan erreicht Natural Instinct 2/2 auf Level 32, Shifting Power auf 40 und Swiftmend auf 60. Somit ist der Build hauptsächlich für schnelles Solo-Leveln mit gelegentlichem Dungeon-Healing gedacht und nicht mit einem voll spezialisierten Resto-Template gleichzusetzen.
 - Das neue Ziel wurde mit dem aktuellen Talentbaum der Community-Datenbank [Jweyant/forever-xp](https://github.com/Jweyant/forever-xp/blob/main/gamedata/talents.json) gegen alle Zeilen- und Vorgängervoraussetzungen geprüft. Der Effekt von Natural Instinct 2/2 ist +20 % kritischer Melee-Schadensbonus sowie +Healing in Höhe von 25 % Intelligenz.
 - Bestehende manuell vergebene Talentpunkte bleiben gespeichert; der automatische Plan wird aus der neuen Zielverteilung neu berechnet. Bereits gewählte persönliche Builds werden nicht ungefragt überschrieben.
+
+## Hunter Solo-Leveling (28.11.2026)
+
+- **Persönlicher Build:** `my-hunter` – Beast Mastery / Marksmanship **35/16/0**. Er erscheint unter **Builds & Talente**, und neue Hunter-Charaktere erhalten ihn als vorausgewählten Build. Bestehende Charakterprofile werden nicht überschrieben.
+- **Talentreihenfolge:** Deadly Aspects 5/5 (10–14), Endurance Training 5/5 (15–19), Pathfinding 2/2 (20–21), Bestial Swiftness (22), Summon Hawk (25), Intimidation (36), Bestial Wrath (40). Danach Marksmanship für Lethal Attacks, Hawk Eye, Careful Aim und Efficiency; abschließend BM Frenzy und Bestial Discipline.
+- **Endstand BM:** Deadly Aspects 5, Endurance Training 5, Pathfinding 2, Bestial Swiftness 1, Summon Hawk 1, Unleashed Fury 5, Focused Fire 2, Ferocity 5, Intimidation 1, Bestial Wrath 1, Frenzy 5, Bestial Discipline 2.
+- **Endstand MM:** Lethal Attacks 5, Hawk Eye 3, Careful Aim 5, Efficiency 3.
+- **Pet-Tipps:** Cat für Single Target, Owl/Bird für mehrere Gegner, Boar als frühes komfortables Level-Pet. Growl in Dungeons deaktivieren. Hunter-Pet erst ab Level 10 nach der entsprechenden Klassenquest.
+- **Datenbasis:** `gamedata/talents.json` aus [Jweyant/forever-xp](https://github.com/Jweyant/forever-xp), Community-Vorlagen und November-2026-Leveling-Guides. Jeder der 51 Talentpunkte wurde gegen Baumtiefen und Abhängigkeiten geprüft. Das ist eine praktische Solo-Leveling-Empfehlung, keine unabhängig verifizierte weltweite Meta- oder Speedrun-Rangliste.
