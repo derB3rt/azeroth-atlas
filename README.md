@@ -6,7 +6,7 @@ A compact German-language fan companion for WoW Forever with builds and talent p
 
 ## Features · Companion 2.2 (2026-11-28)
 
-- **Build library + talents:** 9 classes, personal healer-first Balance/Restoration druid 15/0/36 as well as original Cat/Feral build, level slider, offline Forever talent snapshots and optional updated community talent data.
+- **Build library + talents:** 9 classes, updated Cat/Heal Feral/Restoration 0/32/19 as preferred druid build, with Balance/Restoration 15/0/36 retained as an option, level slider, offline Forever talent snapshots and optional updated community talent data.
 - **Character manager:** multiple profiles, separate levels, factions, builds, personal notes, manual talents, equipment text fields and loot wishlists.
 - **Smart Loot Advisor:** curated dungeon drops with per-role and level heuristics, wishlist, obtained progress, source labels and manual equipment tracking.
 - **Dungeon Companion:** dungeon selection with level and faction filtering, entrance and quest hints where documented, boss-level loot grouping and wishlist interaction.
@@ -72,10 +72,19 @@ Fünf Hauptbereiche ersetzen die frühere Tab-Leiste mit 13 Menüpunkten:
 4. **Farmen & Planen** – Farmkarte, Spots und Sessionplaner
 5. **Mein Charakter** – Profile sowie Notizen und Backup
 
-Der große Hero-Bereich wurde kompakter; Unterbereiche erscheinen erst nach Auswahl des Hauptbereichs. Auf schmalen/hochkant orientierten Bildschirmen bricht die Hauptnavigation automatisch in zwei oder drei Spalten um. Die persönliche Empfehlung für den Druiden ist ein **heilerorientierter Balance/Restoration-Vorschlag 15/0/36**, mit Swiftmend, Nature’s Swiftness und Wild Growth. Der bisherige **Feral / Heal Hybrid 9/32/10** bleibt verfügbar.
+Der große Hero-Bereich wurde kompakter; Unterbereiche erscheinen erst nach Auswahl des Hauptbereichs. Auf schmalen/hochkant orientierten Bildschirmen bricht die Hauptnavigation automatisch in zwei oder drei Spalten um. Die neue Hauptempfehlung für den Druiden ist **Feral / Restoration 0/32/19** mit Natural Instinct 2/2 (früh um Level 31–32), Shifting Power um Level 40 und Swiftmend auf Level 60. Der vorherige Feral / Heal Hybrid 9/32/10 wurde überarbeitet; der **Balance / Restoration 15/0/36** bleibt als Alternative verfügbar.
 
 **Entfernt:** Der Berufe-Levelguide (1–300) und die entsprechenden sichtbaren Bedienelemente. Bestehende gespeicherte Berufe-Planstände in `azeroth-atlas-companion-v2` werden **bewusst nicht gelöscht**; ein früheres Backup oder Git-Revisionsstand kann sie wieder nutzbar machen. Das JSON-Backup exportiert weiterhin den gespeicherten Datenbestand.
 
 **Talentquelle und Einschränkung:** Die 15/0/36-Verteilung wurde anhand der [Forever-Talentdaten von forever-xp](https://github.com/Jweyant/forever-xp) auf Voraussetzungen und 51 Punkte geprüft. Die Verteilung ist ein persönlicher Level-/Dungeon-Kompromiss, kein als optimal belegtes Raid- oder DPS-Benchmark-Ergebnis. Grundlage für Heiler-Builds: [Wowhead Restoration Healer Leveling](https://www.wowhead.com/forever/guide/classes/druid/restoration/healer-leveling-tips) und [Method Restoration Druid](https://www.method.gg/wow-forever/class-guides/restoration-druid/talents).
 
 **Technische Prüfungen, 28.11.2026:** JavaScript-Syntax der drei Skripte, Navigation und deren Asset-Reihenfolge, Erhalt beider Druiden-Builds, Entfernung der Berufs-Navigation, Erhalt der lokalen Speicher-Schlüssel sowie Talentbaum-Validierung. Ein vollständiger erneuter Browser-/Gerätetest der Version 2.2 wurde nicht durchgeführt.
+
+## November 2026 · Heal-Katze neu ausgerichtet
+
+- **Aktiver persönlicher Druiden-Build:** Feral / Restoration **0/32/19**, anstelle der früheren 9/32/10-Punkteverteilung. Die Kennung `my-druid` bleibt gleich, wodurch vorhandene Charakterreferenzen, Favoriten und Notizen erhalten bleiben.
+- **Feral 32:** Ferocity 5, Furor 3, Feral Swiftness 2, Shredding Attacks 2, Savage Fury 2, Feral Charge 1, Sharpened Claws 2, Predatory Strikes 3, Predatory Discipline 1, Blood Frenzy 2, Leader of the Pack 1, Natural Instinct 2, Rend and Tear 5, Shifting Power 1.
+- **Restoration 19:** Heart of the Wild 5, Naturalist 5, Reflection 3, Gift of Nature 5, Swiftmend 1.
+- Der automatische Levelplan erreicht Natural Instinct 2/2 auf Level 32, Shifting Power auf 40 und Swiftmend auf 60. Somit ist der Build hauptsächlich für schnelles Solo-Leveln mit gelegentlichem Dungeon-Healing gedacht und nicht mit einem voll spezialisierten Resto-Template gleichzusetzen.
+- Das neue Ziel wurde mit dem aktuellen Talentbaum der Community-Datenbank [Jweyant/forever-xp](https://github.com/Jweyant/forever-xp/blob/main/gamedata/talents.json) gegen alle Zeilen- und Vorgängervoraussetzungen geprüft. Der Effekt von Natural Instinct 2/2 ist +20 % kritischer Melee-Schadensbonus sowie +Healing in Höhe von 25 % Intelligenz.
+- Bestehende manuell vergebene Talentpunkte bleiben gespeichert; der automatische Plan wird aus der neuen Zielverteilung neu berechnet. Bereits gewählte persönliche Builds werden nicht ungefragt überschrieben.
