@@ -29,6 +29,26 @@
   render=function(){
     if(state.tab==='professions')state.tab='overview';
     renderOriginal();
+    if(state.tab==='overview' && state.classId==='hunter' && state.buildId==='my-hunter'){
+      const container=document.querySelector('#section-overview');
+      if(container){
+        const html=`<section class="atlas-recommendation" aria-label="Hunter Level-Guide">
+          <div class="atlas-rec-copy">
+            <div class="atlas-rec-label">LEVEL-GUIDE · BEAST MASTERY</div>
+            <h3>Hunter 1–60 <span>35 / 16 / 0</span></h3>
+            <p>Pet bindet Gegner, du hältst Auto Shot aktiv. Cat: guter Einzelschaden. Owl/Bird: hilfreich für mehrere Gegner. Boar: angenehmer Einstieg mit Charge. Ab Level 10 Pet zähmen und trainieren; in Dungeons Growl deaktivieren.</p>
+          </div>
+          <div class="atlas-rec-actions">
+            <button type="button" class="atlas-rec-primary" data-tab="talents">Level-Talentplan öffnen</button>
+            <button type="button" class="atlas-rec-secondary" data-tab="builds">Andere Builds</button>
+          </div>
+        </section>`;
+        const strip=container.querySelector('.atlas-character-strip');
+        if(strip)strip.insertAdjacentHTML('afterend',html);
+        else container.insertAdjacentHTML('afterbegin',html);
+      }
+      return;
+    }
     if(state.tab!=='overview'||state.classId!=='druid')return;
     const container=document.querySelector('#section-overview');
     if(!container)return;
