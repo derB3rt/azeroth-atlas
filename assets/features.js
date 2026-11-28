@@ -11,7 +11,7 @@
  const uid=()=>('c-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8));
  const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
  const selectedBuildFor=id=>BUILDS.find(x=>x.id===id);
- const firstBuildFor=classId=>classId==='druid'?'my-druid':BUILDS.find(x=>x.classId===classId)?.id||'my-druid';
+ const firstBuildFor=classId=>classId==='druid'?'my-druid':classId==='hunter'?'my-hunter':BUILDS.find(x=>x.classId===classId)?.id||'my-druid';
  const active=()=>companion.characters.find(c=>c.id===companion.activeId)||companion.characters[0];
  const clampLevel=n=>Math.min(60,Math.max(1,Number.isFinite(+n)?Math.round(+n):1));
  function newCharacter({name,classId='druid',level=10,faction='Horde',buildId}={}){
