@@ -32,15 +32,15 @@
     if(state.tab!=='overview'||state.classId!=='druid')return;
     const container=document.querySelector('#section-overview');
     if(!container)return;
-    const active=state.buildId==='my-druid-hotdot';
+    const active=state.buildId==='my-druid';
     const callout=`<section class="atlas-recommendation" aria-label="Druiden Build Empfehlung">
-       <div class="atlas-rec-copy"><div class="atlas-rec-label">EMPFOHLEN FÜR DEINEN HEIL-FOKUS</div>
-         <h3>Balance / Restoration <span>15 / 0 / 36</span></h3>
-         <p>Dungeon-Healing im Vordergrund, mit Wrath und Moonfire für Solo-Quests. Swiftmend, Nature's Swiftness und Wild Growth sind zentrale Heil-Talente. Dein Katzen-Hybrid bleibt weiterhin verfügbar.</p>
+       <div class="atlas-rec-copy"><div class="atlas-rec-label">DEIN AKTUELLER FAVORIT · SOLO & DUNGEON-HEAL</div>
+         <h3>Feral / Restoration · Heal-Katze <span>0 / 32 / 19</span></h3>
+         <p>Schnell als Katze questen und mit Heilset Dungeons unterstützen. Natural Instinct verbessert Melee-Krits und die Heilung auf Basis deiner Intelligenz. Später kommen Shifting Power und Swiftmend dazu. Der Balance/Resto-Build bleibt als Alternative erhalten.</p>
        </div>
        <div class="atlas-rec-actions">
-         <button type="button" class="atlas-rec-primary" data-choose-build="my-druid-hotdot">${active?'Heil-Build aktiv ✓':'Heil-Build wählen'}</button>
-         <button type="button" class="atlas-rec-secondary" data-tab="compare">Mit Katze vergleichen</button>
+         <button type="button" class="atlas-rec-primary" data-choose-build="my-druid">${active?'Heal-Katze aktiv ✓':'Heal-Katze wählen'}</button>
+         <button type="button" class="atlas-rec-secondary" data-tab="compare">Mit Balance/Resto vergleichen</button>
        </div>
     </section>`;
     const strip=container.querySelector('.atlas-character-strip');
